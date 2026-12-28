@@ -1,6 +1,6 @@
 # Eject USB
 
-Safely eject, unmount and mount external drives from a small menu, on Windows and Mac.
+Safely eject, unmount and mount external drives from a small menu, on Windows, Mac and Linux.
 Handy when the eject option in Windows is greyed out or says the drive is in use.
 
 It only lists external drives, never the one your computer started from, and it never
@@ -37,10 +37,28 @@ Double-click `Eject USB.command`. It needs no other files.
 - In Terminal it accepts `list`, `eject NAME`, `unmount NAME` and `mount NAME`.
 - There is no reconnect on Mac: replug the drive to use it again after an eject.
 
+## Linux
+
+Download `eject-usb.sh`, then in a terminal in that folder:
+
+```
+chmod +x eject-usb.sh
+./eject-usb.sh
+```
+
+To open it from your app menu instead, run `./eject-usb.sh install` once. It adds
+**Eject USB** for your user only, and `./eject-usb.sh uninstall` removes it.
+
+- It needs `udisks2`, which most desktop distributions already include.
+- It also accepts `list`, `eject NAME`, `unmount NAME` and `mount NAME`.
+- Only USB drives are listed. Ejecting an unlocked encrypted (LUKS) drive also locks it.
+- There is no reconnect on Linux: replug the drive to use it again after an eject.
+
 ## Status
 
 - **Windows:** eject, unmount, mount and reconnect were tested on one real USB SSD.
 - **Mac:** tested only against a simulated `diskutil`, not yet on a real Mac.
+- **Linux:** tested on Ubuntu 24.04 with simulated drives, not yet with a real USB drive.
 
 ## Building the Windows app
 

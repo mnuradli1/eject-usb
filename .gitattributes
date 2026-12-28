@@ -1,5 +1,6 @@
-# The Mac script only runs with LF line endings; the Windows scripts use CRLF.
+# The Mac and Linux scripts only run with LF line endings; the Windows scripts use CRLF.
 *.command text eol=lf
+*.sh      text eol=lf
 *.ps1     text eol=crlf
 *.cmd     text eol=crlf
 *.cs      text
