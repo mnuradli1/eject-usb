@@ -49,3 +49,7 @@ Double-click `Eject USB.command`. It needs no other files.
 ```
 C:\Windows\Microsoft.NET\Framework64\v4.0.30319\csc.exe /target:exe /win32icon:eject.ico "/out:..\Eject USB.exe" launcher.cs
 ```
+
+## License
+
+[MIT](LICENSE)
